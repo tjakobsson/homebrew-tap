@@ -6,28 +6,28 @@
 class UatuEdge < Formula
   desc "Docs-tree watcher with Markdown/AsciiDoc preview and review-load score"
   homepage "https://github.com/tjakobsson/uatu"
-  version "0.8.0-edge.20261228113509.d3ca9da"
+  version "0.8.0-edge.20261228210848.f11103c"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/tjakobsson/uatu/releases/download/edge/uatu-darwin-arm64.zip"
-      sha256 "1c22d7f8c3972dec57dc09ff73e8566731a52eeee6ac29da470df2b70351d445"
+      sha256 "b81f55d076c4c6cc9bfea0c62ec4e49ceb78f6f9884f7777e6cb5a8db851bff8"
     end
     on_intel do
       url "https://github.com/tjakobsson/uatu/releases/download/edge/uatu-darwin-x64.zip"
-      sha256 "1bef331a7c3ffa8e2564592e2859783fb522e7ec3351878c7ea754e507e65200"
+      sha256 "07e5e967fe2cf449a7cb61c908dfa9cf9f0f11562894e1851429a1cc5d84ba54"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/tjakobsson/uatu/releases/download/edge/uatu-linux-arm64.tar.gz"
-      sha256 "6ecbd59d0612526d45935d73952772312fb63b3a7b4d94e83820dbab82f642ec"
+      sha256 "b9ef165fd2381666180d217563f89711f4e0c9e545a5a10af688db5f9f7f617c"
     end
     on_intel do
       url "https://github.com/tjakobsson/uatu/releases/download/edge/uatu-linux-x64.tar.gz"
-      sha256 "f86882074d0195759258d2079ffbb56a6583c7b742ea55f3a53478f697155967"
+      sha256 "e72cf7345b895328fab07f64b3f262e4e1664703a8ffc7f17c4bf7fcbc2293cb"
     end
   end
 
